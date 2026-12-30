@@ -5,6 +5,7 @@ I enjoy turning unclear problems into simple, useful software.
 ## Projects
 
 - [Tyquill](https://github.com/tyquill) — An AI-powered newsletter service.
+- [Motif](https://github.com/ponycompute/motif) - AI Agent native pixel editor
 
 ## Open Source
 
